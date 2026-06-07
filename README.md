@@ -63,3 +63,7 @@ UI follows tokens in `DESIGN.md` (Cursor design system via getdesign).
 ## Rate limiting
 
 The API allows 10 requests per minute per IP using an in-memory map. For production, replace with Redis or a similar store.
+
+## Windows note
+
+`@cursor/sdk` depends on `sqlite3`, which requires native bindings. If generation fails with a bindings error, run `npm rebuild sqlite3` (Visual Studio Build Tools may be required) or install on WSL/Linux.
