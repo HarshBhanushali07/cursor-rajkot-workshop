@@ -1,0 +1,9 @@
+---
+description: Read DESIGN.md before any UI work
+globs: app/**/*.tsx, components/**/*.tsx, app/globals.css
+alwaysApply: false
+---
+
+Before writing or changing any UI, read DESIGN.md at the project root.
+Match tokens, type scale, spacing, and component patterns exactly.
+Do not invent colors, radii, or motion outside the spec.

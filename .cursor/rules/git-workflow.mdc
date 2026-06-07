@@ -1,0 +1,36 @@
+---
+description: Commit and push after each file or feature — conventional commits
+alwaysApply: true
+---
+
+# Git Workflow
+
+After completing each file or feature, immediately run:
+
+git add <changed-files>
+git commit -m "<type>(<scope>): <what-and-why>"
+git push
+
+## Commit message rules
+
+- Conventional commits: feat, fix, chore, style, refactor
+- Scope = filename or feature (e.g. feat(ChatPanel): add streaming message bubbles)
+- Be specific — no "update files" or "fix stuff"
+- Natural, concise, past-tense verbs — write like a human dev
+
+## Commit cadence — one commit per
+
+- New file created
+- Feature completed (streaming, preview, copy, tabs, etc.)
+- Bug fixed
+- Dependency added
+
+Never batch everything into one commit at the end.
+
+## On failure
+
+Fix inline, verify, then:
+
+git commit -m "fix(<scope>): <what-broke-and-how-fixed>"
+
+before continuing to the next task.

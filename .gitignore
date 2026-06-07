@@ -26,7 +26,12 @@ yarn-debug.log*
 yarn-error.log*
 
 # local env files
+.env
+.env.local
 .env*.local
+
+# cursor plans and secrets
+.cursor/plans/
 
 # vercel
 .vercel
